@@ -1,3 +1,7 @@
+Finished Pages:
+* [02.-Planning](https://github.com/bicknyers/glm4-logprob-distill/wiki/02.-Planning)
+
+
 TODO: high level overview TLDR page with table of contents
 
 # Welcome to the glm4-logprob-distill wiki!
