@@ -1,5 +1,5 @@
 Finished Pages:
-* [01.-Planning](https://github.com/bicknyers/glm4-logprob-distill/wiki/02.-Planning)
+* [01.-Planning](https://github.com/bicknyers/glm4-logprob-distill/wiki/01.-Planning)
 
 
 Page under construction
