@@ -1,35 +1,54 @@
 Finished Pages:
-* [02.-Planning](https://github.com/bicknyers/glm4-logprob-distill/wiki/02.-Planning)
+* [01.-Planning](https://github.com/bicknyers/glm4-logprob-distill/wiki/02.-Planning)
 
+
+Page under construction
 
 TODO: high level overview TLDR page with table of contents
 
-# Welcome to the glm4-logprob-distill wiki!
-## H2
-### H3
+[//]: # (# Welcome to the glm4-logprob-distill wiki!)
 
-[Link Text](https://www.google.com/)
+[//]: # (## H2)
 
-![](https://upload.wikimedia.org/wikipedia/en/5/5f/Original_Doge_meme.jpg)
+[//]: # (### H3)
 
-`Single Line Code`
+[//]: # ()
+[//]: # ([Link Text]&#40;https://www.google.com/&#41;)
 
-```
-Multi
-Line
-Code
-```
+[//]: # ()
+[//]: # (![]&#40;https://upload.wikimedia.org/wikipedia/en/5/5f/Original_Doge_meme.jpg&#41;)
 
-**Bold**
+[//]: # ()
+[//]: # (`Single Line Code`)
 
-_Italic_
+[//]: # ()
+[//]: # (```)
 
-> Blockquote
+[//]: # (Multi)
 
-* Bullet list
-1. Number list
+[//]: # (Line)
 
-***
+[//]: # (Code)
 
+[//]: # (```)
 
-***
+[//]: # ()
+[//]: # (**Bold**)
+
+[//]: # ()
+[//]: # (_Italic_)
+
+[//]: # ()
+[//]: # (> Blockquote)
+
+[//]: # ()
+[//]: # (* Bullet list)
+
+[//]: # (1. Number list)
+
+[//]: # ()
+[//]: # (***)
+
+[//]: # ()
+[//]: # ()
+[//]: # (***)
